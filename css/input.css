@@ -1,0 +1,54 @@
+@import url('https://fonts.googleapis.com/css2?family=Golos+Text:wght@400..900&&family=Unbounded:wght@200..900&display=swap');
+@import "tailwindcss";
+
+@theme {
+    --font-sans: "Golos Text", sans-serif, system-ui, sans-serif;
+    --font-unbounded: "Unbounded", sans-serif;
+    --color-dark-green: #457A4C
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+  }
+}
+
+header {
+    position: fixed;
+    top: 0;
+    width: 100%;
+    height: 60px;
+    background-color: white;
+    display: flex;
+    padding: 10px 80px;
+    justify-content: space-between;
+    align-items: center;
+    box-shadow: 0 4px 4px rgba(0, 0, 0, 0.25);
+    z-index: 10;
+}
+
+h1, h2, h3, h4 {
+    font-family: "Unbounded", sans-serif;
+    font-weight: bold;
+    color: var(--color-dark-green)
+}
+
+h2 {
+    font-size: 48px;
+}
+
+h3 {
+    font-size: 36px;
+}
+
+h4 {
+    font-size: 32px;
+}
+
+section {
+    padding: 80px;
+}
+
+p {
+    font-size: 20px;
+}
