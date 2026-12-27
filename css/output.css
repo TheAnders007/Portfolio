@@ -12,8 +12,6 @@
     --font-weight-medium: 500;
     --font-weight-semibold: 600;
     --font-weight-bold: 700;
-    --default-transition-duration: 150ms;
-    --default-transition-timing-function: cubic-bezier(0.4, 0, 0.2, 1);
     --default-font-family: var(--font-sans);
     --default-mono-font-family: var(--font-mono);
     --font-unbounded: "Unbounded", sans-serif;
@@ -178,6 +176,12 @@
   .top-\[8px\] {
     top: 8px;
   }
+  .top-\[28px\] {
+    top: 28px;
+  }
+  .right-0 {
+    right: 0px;
+  }
   .right-\[8px\] {
     right: 8px;
   }
@@ -208,8 +212,11 @@
   .flex {
     display: flex;
   }
-  .table {
-    display: table;
+  .grid {
+    display: grid;
+  }
+  .hidden {
+    display: none;
   }
   .aspect-square {
     aspect-ratio: 1 / 1;
@@ -218,12 +225,19 @@
     width: 50px;
     height: 50px;
   }
+  .size-\[284px\] {
+    width: 284px;
+    height: 284px;
+  }
   .size-\[380px\] {
     width: 380px;
     height: 380px;
   }
   .h-\[24px\] {
     height: 24px;
+  }
+  .h-\[48\%\] {
+    height: 48%;
   }
   .h-\[650px\] {
     height: 650px;
@@ -233,6 +247,15 @@
   }
   .min-h-\[60px\] {
     min-height: 60px;
+  }
+  .w-\[75\%\] {
+    width: 75%;
+  }
+  .w-\[140px\] {
+    width: 140px;
+  }
+  .w-\[284px\] {
+    width: 284px;
   }
   .w-\[380px\] {
     width: 380px;
@@ -246,9 +269,6 @@
   .flex-1 {
     flex: 1;
   }
-  .border-collapse {
-    border-collapse: collapse;
-  }
   .scale-101 {
     --tw-scale-x: 101%;
     --tw-scale-y: 101%;
@@ -258,8 +278,8 @@
   .transform {
     transform: var(--tw-rotate-x, ) var(--tw-rotate-y, ) var(--tw-rotate-z, ) var(--tw-skew-x, ) var(--tw-skew-y, );
   }
-  .resize {
-    resize: both;
+  .grid-cols-2 {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
   }
   .flex-col {
     flex-direction: column;
@@ -312,11 +332,17 @@
   .gap-\[36px\] {
     gap: 36px;
   }
+  .rounded-\[10px\] {
+    border-radius: 10px;
+  }
   .rounded-\[20px\] {
     border-radius: 20px;
   }
   .rounded-\[50px\] {
     border-radius: 50px;
+  }
+  .rounded-\[80px\] {
+    border-radius: 80px;
   }
   .\!rounded-tl-\[20px\] {
     border-top-left-radius: 20px !important;
@@ -346,6 +372,12 @@
     border-style: var(--tw-border-style);
     border-width: 1px;
   }
+  .border-\[\#93D486\] {
+    border-color: #93D486;
+  }
+  .border-\[\#ECF4E8\] {
+    border-color: #ECF4E8;
+  }
   .border-dark-green {
     border-color: var(--color-dark-green);
   }
@@ -354,6 +386,9 @@
   }
   .bg-dark-green {
     background-color: var(--color-dark-green);
+  }
+  .bg-white {
+    background-color: var(--color-white);
   }
   .bg-linear-to-t {
     --tw-gradient-position: to top;
@@ -378,11 +413,20 @@
     --tw-gradient-to: var(--color-white);
     --tw-gradient-stops: var(--tw-gradient-via-stops, var(--tw-gradient-position), var(--tw-gradient-from) var(--tw-gradient-from-position), var(--tw-gradient-to) var(--tw-gradient-to-position));
   }
+  .object-cover {
+    object-fit: cover;
+  }
+  .object-\[0_-220px\] {
+    object-position: 0 -220px;
+  }
   .p-4 {
     padding: calc(var(--spacing) * 4);
   }
   .p-\[80px\] {
     padding: 80px;
+  }
+  .\!px-0 {
+    padding-inline: 0px !important;
   }
   .px-\[12px\] {
     padding-inline: 12px;
@@ -402,17 +446,23 @@
   .pt-\[60px\] {
     padding-top: 60px;
   }
+  .pb-\[28px\] {
+    padding-bottom: 28px;
+  }
   .pl-\[16px\] {
     padding-left: 16px;
-  }
-  .pl-\[60px\] {
-    padding-left: 60px;
   }
   .text-center {
     text-align: center;
   }
   .font-unbounded {
     font-family: var(--font-unbounded);
+  }
+  .\!text-\[18px\] {
+    font-size: 18px !important;
+  }
+  .\!text-\[40px\] {
+    font-size: 40px !important;
   }
   .text-\[12px\] {
     font-size: 12px;
@@ -447,14 +497,14 @@
   .\!text-\[\#64B37C\] {
     color: #64B37C !important;
   }
+  .text-\[\#64B37C\] {
+    color: #64B37C;
+  }
   .text-dark-green {
     color: var(--color-dark-green);
   }
   .text-white {
     color: var(--color-white);
-  }
-  .underline {
-    text-decoration-line: underline;
   }
   .shadow-xl\/20 {
     --tw-shadow-alpha: 20%;
@@ -465,17 +515,16 @@
     --tw-shadow: 0 20px 25px -5px var(--tw-shadow-color, rgb(0 0 0 / 0.1)), 0 8px 10px -6px var(--tw-shadow-color, rgb(0 0 0 / 0.1));
     box-shadow: var(--tw-inset-shadow), var(--tw-inset-ring-shadow), var(--tw-ring-offset-shadow), var(--tw-ring-shadow), var(--tw-shadow);
   }
-  .outline {
-    outline-style: var(--tw-outline-style);
-    outline-width: 1px;
-  }
   .filter {
     filter: var(--tw-blur, ) var(--tw-brightness, ) var(--tw-contrast, ) var(--tw-grayscale, ) var(--tw-hue-rotate, ) var(--tw-invert, ) var(--tw-saturate, ) var(--tw-sepia, ) var(--tw-drop-shadow, );
   }
-  .transition {
-    transition-property: color, background-color, border-color, outline-color, text-decoration-color, fill, stroke, --tw-gradient-from, --tw-gradient-via, --tw-gradient-to, opacity, box-shadow, transform, translate, scale, rotate, filter, -webkit-backdrop-filter, backdrop-filter, display, content-visibility, overlay, pointer-events;
-    transition-timing-function: var(--tw-ease, var(--default-transition-timing-function));
-    transition-duration: var(--tw-duration, var(--default-transition-duration));
+  @media (hover: hover) {
+    .hover\:cursor-pointer:hover {
+      cursor: pointer;
+    }
+    .hover\:bg-\[\#ECF4E8\]:hover {
+      background-color: #ECF4E8;
+    }
   }
   @media (width >= 48rem) {
     .md\:top-\[24px\] {
@@ -520,6 +569,9 @@
     }
     .xl\:grid-cols-3 {
       grid-template-columns: repeat(3, minmax(0, 1fr));
+    }
+    .xl\:grid-cols-4 {
+      grid-template-columns: repeat(4, minmax(0, 1fr));
     }
     .xl\:flex-row {
       flex-direction: row;
@@ -575,7 +627,7 @@ section {
 }
 @media (min-width: 720px) {
   section {
-    padding: 80px;
+    padding: 40px 80px;
   }
   h2 {
     font-size: 48px;
@@ -590,12 +642,12 @@ section {
     font-size: 20px;
   }
 }
-a {
+a, button {
   cursor: pointer;
 }
 .proj-cover {
-  box-shadow: 0 5px 4px rgba(0, 0, 0, 0.3);
-  border-radius: 80px;
+  box-shadow: 0 5px 4px rgba(0, 0, 0, 0.2);
+  border-radius: 60px;
   overflow: hidden;
   transform-origin: center;
   transition: transform 500ms;
@@ -761,11 +813,6 @@ a {
   inherits: false;
   initial-value: 0 0 #0000;
 }
-@property --tw-outline-style {
-  syntax: "*";
-  inherits: false;
-  initial-value: solid;
-}
 @property --tw-blur {
   syntax: "*";
   inherits: false;
@@ -855,7 +902,6 @@ a {
       --tw-ring-offset-width: 0px;
       --tw-ring-offset-color: #fff;
       --tw-ring-offset-shadow: 0 0 #0000;
-      --tw-outline-style: solid;
       --tw-blur: initial;
       --tw-brightness: initial;
       --tw-contrast: initial;

@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> Portfólio - Frog Jump </title>
+    <link rel="icon" type="image/x-icon" href="../assets/icons/anahata_icon.svg">
+    <link rel="stylesheet" href="../css/output.css" />
+</head>
+
+<body>
+    <header>
+        <img src="../assets/icons/anahata_icon.svg" alt="Símbolo do Portfólio" width="30px" />
+        <nav>
+            <ul class="flex text-[12px] gap-[36px]">
+                <li> <a href="../index.html"> HOME </a> </li>
+                <li class="relative">
+                    <button id="projects-nav" class="font-semibold"> PROJETOS </button>
+                    <ul id="projects-menu"
+                        class="hidden bg-white absolute top-[28px] right-0 py-[12px] w-[140px] rounded-[10px] shadow-xl border border-[#ECF4E8] flex flex-col">
+                        <li class="hover:bg-[#ECF4E8] hover:cursor-pointer py-[8px] px-[12px]"> <a> Mural SMD </a> </li>
+                        <li class="hover:bg-[#ECF4E8] hover:cursor-pointer py-[8px] px-[12px] font-semibold"> <a> Frog
+                                Jump </a> </li>
+                        <li class="hover:bg-[#ECF4E8] hover:cursor-pointer py-[8px] px-[12px]"> <a> Galeria Fortaleza
+                            </a> </li>
+                        <li class="hover:bg-[#ECF4E8] hover:cursor-pointer py-[8px] px-[12px]"> <a> Portal JAC </a>
+                        </li>
+                        <li class="hover:bg-[#ECF4E8] hover:cursor-pointer py-[8px] px-[12px]"> <a> Bella e o Mistério
+                                dos Microplásticos </a> </li>
+                    </ul>
+                </li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section class="bg-linear-to-t from-[#ECF4E8] to-white flex flex-col">
+            <section class="flex flex-col gap-[12px] !px-0">
+                <h1 class="text-[40px] xl:text-[64px] text-center xl:text-left"> FROG JUMP </h1>
+                <p>
+                    No contexto da disciplina de Matemática Aplicada a Multimídia, Frog Jump é um jogo educacional
+                    desenvolvido para
+                    <b> auxiliar o ensino da Matemática para estudantes do Ensino Fundamental I </b> por meio da disputa
+                    entre dois
+                    sapos que avançam em um percurso de vitórias-régias ao resolver corretamente cálculos de adição e
+                    subtração.
+                </p>
+
+                <div class="grid grid-cols-2 gap-4">
+                    <div> 
+                        <span class="text-[22px] font-unbounded font-bold text-[#64B37C]"> CATEGORIA </span>  
+                        <p class="!text-[18px]"> Tecnologia Educacional, Programação Web </p>
+                    </div>
+                    <div> 
+                        <span class="text-[22px] font-unbounded font-bold text-[#64B37C]"> EQUIPE </span>  
+                        <p class="!text-[18px]"> Anderson Maia, Naamã Alecsander e Pedro Bruno </p>
+                    </div>
+                    <div> 
+                        <span class="text-[22px] font-unbounded font-bold text-[#64B37C]"> FUNÇÃO </span> 
+                        <p class="!text-[18px]"> Codificação do Jogo </p>
+                    </div>
+                    <div> 
+                        <span class="text-[22px] font-unbounded font-bold text-[#64B37C]"> FERRAMENTAS </span> 
+                        <p class="!text-[18px]"> Figma, p5.js </p> 
+                    </div>
+                </div>
+
+                <div class="mt-[12px] relative flex justify-between h-[650px] gap-4">
+                    <img class="w-[75%] object-cover object-[0_-220px] rounded-[80px] rounded-tl-[20px] rounded-br-[20px]" src="../assets/images/projects/frog_jump/cover.png">
+                    <div class="flex flex-col gap-4 justify-between">
+                        <img class="rounded-[20px] h-[48%] aspect-ratio object-cover" src="../assets/images/projects/frog_jump/screen_01.png">
+                        <img class="rounded-[20px] h-[48%] object-cover" src="../assets/images/projects/frog_jump/screen_02.png">
+                    </div>
+                    
+                </div>
+            </section>
+
+            <section class="!px-0">
+                <h2> CONTEXTO </h2>
+
+                <p>
+                    O projeto final da componente curricular Matemática Aplicada à Multimídia I (MAMI), no semestre 2026.1, exigia o
+                    desenvolvimento de um recurso educativo para auxiliar no processo de aprendizagem de algum tópico qualquer da
+                    Matemática, podendo envolver conceitos abordados na própria disciplina ou algo mais basilar para utilização em 
+                    escolas públicas.
+                </p>
+                <br>
+                <p>
+                    Dessa forma, o trio desenvolveu um jogo, tendo em vista que a utilização desse formato de mídia como recurso 
+                    pedagógico vem ganhando espaço crescente no campo educacional, sobretudo entre crianças em fase de alfabetização 
+                    matemática, por permitir que o aprendizado ocorra de forma mais espontânea e prazerosa.
+                </p>
+                <br>
+                <p>
+                    No caso do Frog Jump, esse potencial se manifesta por meio da dinâmica competitiva entre dois jogadores, que precisam
+                    resolver cálculos de adição e subtração o mais rápido possível para avançar no percurso. Além disso, essa dinâmica 
+                    reforça o conteúdo matemático previsto na BNCC para o 3º ano do Ensino Fundamental I e estimula habilidades como 
+                    agilidade de raciocínio, tomada de decisão sob pressão de tempo e, indiretamente, a familiarização com dispositivos 
+                    digitais.
+                </p>
+                <br>
+                <p>
+                    O recurso foi desenvolvido utilizando a biblioteca p5.js, ferramenta baseada em JavaScript voltada para a criação de 
+                    projetos visuais e interativos, amplamente utilizada em contextos educacionais e de prototipagem rápida por sua 
+                    acessibilidade e flexibilidade gráfica. A escolha dessa ferramenta permitiu a construção de uma interface dinâmica, 
+                    com atualização em tempo real das respostas dos jogadores e verificação instantânea da correção dos cálculos propostos.
+                </p>
+            </section>
+
+            <section class="!px-0">
+                <h2> EXPERIMENTE </h2>
+
+                <iframe src="https://theanders007.github.io/Frog-Jump/" class="mt-[12px] bg-white w-full h-[650px] border border-[#93D486]"></iframe>
+            </section>
+        </section>
+
+        <section class="bg-linear-to-t from-white to-[#ECF4E8]">
+            <h2 class="!text-[40px]"> CONFIRA OUTROS PROJETOS </h2>
+
+            <ul class="mt-[24px] flex flex-col xl:grid xl:grid-cols-4 w-full gap-10">
+                <li class="flex justify-center"> 
+                    <article class="w-[284px] flex flex-col gap-[24px]">
+                        <a 
+                            href="../pages/mural.html" 
+                            class="block !rounded-tl-[20px] !rounded-br-[20px] proj-cover"
+                        > 
+                            <img src="../assets/images/projects/mural/cover.png" class="scale-101 size-[284px]">
+                        </a>
+                        <div class="flex flex-col gap-[8px]">
+                            <div class="text-[12px] text-dark-green font-medium flex"> 
+                                <span class="bg-[#CBF3BB] px-[12px] py-[8px] rounded-[20px]"> Programação Web </span> 
+                            </div>
+
+                            <div>
+                                <span class="font-semibold text-[20px]"> Mural SMD </span>
+                                <p class="!text-[18px]"> Sistema destinado à divulgação de informações relevantes à comunidade acadêmica do curso de Sistemas e Mídias Digitais. </p>
+                            </div>
+                        </div>
+                    </article>
+                </li>
+
+                <li class="flex justify-center"> 
+                    <article class="w-[284px] flex flex-col gap-[24px]">
+                        <a 
+                            href="../pages/mural.html" 
+                            class="block proj-cover"
+                        > 
+                            <img src="../assets/images/projects/galeria_fortaleza/cover.png" class="scale-101 size-[284px]">
+                        </a>
+                        <div class="flex flex-col gap-[8px]">
+                            <div class="text-[12px] text-dark-green font-medium flex gap-[10px]"> 
+                                <span class="bg-[#CBF3BB] px-[12px] py-[8px] rounded-[20px]"> Design UI/UX </span> 
+                                <span class="bg-[#CBF3BB] px-[12px] py-[8px] rounded-[20px]"> Design Gráfico </span> 
+                            </div>
+
+                            <div>
+                                <span class="font-semibold text-[20px]"> Galeria Fortaleza </span>
+                                <p class="!text-[18px]"> Protótipo de landing page com o propósito de incentivar o turismo criativo em Fortaleza por meio de uma gamificação com fotos. </p>
+                            </div>
+                        </div>
+                    </article>
+                </li>
+
+                <li class="flex justify-center"> 
+                    <article class="w-[284px] flex flex-col gap-[24px]">
+                        <a 
+                            href="../pages/mural.html" 
+                            class="block proj-cover"
+                        > 
+                            <img src="../assets/images/projects/portal_jac/cover.png" class="scale-101 size-[284px]">
+                        </a>
+                        <div class="flex flex-col gap-[8px]">
+                            <div class="text-[12px] text-dark-green font-medium flex"> 
+                                <span class="bg-[#CBF3BB] px-[12px] py-[8px] rounded-[20px]"> Design UI/UX </span> 
+                            </div>
+
+                            <div>
+                                <span class="font-semibold text-[20px]"> Portal JAC </span>
+                                <p class="!text-[18px]"> Protótipo interativo de um sistema com o objetivo de gerenciar as turmas participantes e avaliações das peças teatrais da Mostra JAC do IFCE. </p>
+                            </div>
+                        </div>
+                    </article>
+                </li>
+
+                <li class="flex justify-center"> 
+                    <article class="w-[284px] flex flex-col gap-[24px]">
+                        <a 
+                            href="../pages/mural.html" 
+                            class="block !rounded-tr-[20px] !rounded-bl-[20px] proj-cover"
+                        > 
+                            <img src="../assets/images/projects/bella/cover.png" class="scale-101 size-[284px]">
+                        </a>
+                        <div class="flex flex-col gap-[8px]">
+                            <div class="text-[12px] text-dark-green font-medium flex"> 
+                                <span class="bg-[#CBF3BB] px-[12px] py-[8px] rounded-[20px]"> Tecnologia Educacional </span> 
+                            </div>
+
+                            <div>
+                                <span class="font-semibold text-[20px]"> Bella e o Mistério dos Microplásticos </span>
+                                <p class="!text-[18px]"> Narrativas em formato de webcomics e vídeos para divulgação da relevante temática dos microplásticos. </p>
+                            </div>
+                        </div>
+                    </article>
+                </li>
+            </ul>
+        </section>
+    </main>
+
+     <footer class="flex flex-col items-center bg-linear-to-t from-[#ECF4E8] to-white px-[20px] md:px-[80px] pb-[28px]">
+        <hr class="w-full border-dark-green mb-[28px]"/>
+        <div class="flex justify-between items-center w-full">
+            <img src="../assets/icons/anahata_icon.svg" class="size-[50px]"/>
+            <span class="w-fit h-fit text-[14px] md:text-[16px] text-dark-green"> &copy; Anderson Maia Santos </span>
+            <span class="w-fit h-fit text-[14px] md:text-[16px] text-dark-green font-semibold"> PORTFÓLIO 2027 </span>
+        </div>
+    </footer>
+</body>
+
+<script src="../scripts/projects_menu.js"> </script>
+
+</html>

@@ -14,12 +14,21 @@
         <img src="assets/icons/anahata_icon.svg" alt="Símbolo do Portfólio" width="30px" />
         <nav>
             <ul class="flex text-[12px] gap-[36px]">
-                <li> <a href="index.html"> HOME </a> </li>
-                <li> <a> PROJETOS </a> </li>
+                <li> <a href="index.html" class="font-semibold"> HOME </a> </li>
+                <li class="relative"> 
+                    <button id="projects-nav"> PROJETOS </button> 
+                    <ul id="projects-menu" class="hidden bg-white absolute top-[28px] right-0 py-[12px] w-[140px] rounded-[10px] shadow-xl border border-[#ECF4E8] flex flex-col"> 
+                        <li> <a href="pages/mural_smd.html" class="hover:bg-[#ECF4E8] hover:cursor-pointer py-[8px] px-[12px] flex flex-1"> Mural SMD </a> </li>
+                        <li> <a href="pages/frog_jump.html" class="hover:bg-[#ECF4E8] hover:cursor-pointer py-[8px] px-[12px] flex flex-1"> Frog Jump </a> </li>
+                        <li> <a href="pages/galeria_fortaleza.html" class="hover:bg-[#ECF4E8] hover:cursor-pointer py-[8px] px-[12px] flex flex-1"> Galeria Fortaleza </a> </li>
+                        <li> <a href="pages/portal_jac.html" class="hover:bg-[#ECF4E8] hover:cursor-pointer py-[8px] px-[12px] flex flex-1"> Portal JAC </a> </li>
+                        <li> <a href="pages/bella.html" class="hover:bg-[#ECF4E8] hover:cursor-pointer py-[8px] px-[12px] flex flex-1"> Bella e o Mistério dos Microplásticos </a> </li>
+                    </ul>
+                </li>
             </ul>
         </nav>
     </header>
-
+    
     <main class="pt-[60px]">
         <section class="bg-linear-to-t from-white to-[#ECF4E8] h-[650px] flex flex-col-reverse gap-2 xl:flex-row items-center justify-center xl:justify-between">
             <h1 class="text-[40px] xl:text-[64px] text-center xl:text-left"> PORTFÓLIO <br> ANDERSON MAIA</h1>
@@ -131,7 +140,7 @@
                 <li class="flex justify-center"> 
                     <article class="w-[380px] flex flex-col gap-[24px]">
                         <a 
-                            href="pages/mural.html" 
+                            href="pages/frog_jump.html" 
                             class="block rounded-tl-[20px] rounded-tr-[80px] rounded-bl-[80px] rounded-br-[20px] proj-cover"
                         > 
                             <img src="assets/images/projects/frog_jump/cover.png" class="scale-101">
@@ -240,5 +249,7 @@
         </div>
     </footer>
 </body>
+
+<script src="scripts/projects_menu.js"> </script>
 
 </html>
