@@ -21,16 +21,16 @@
     </header>
 
     <main class="pt-[60px]">
-        <section class="bg-linear-to-t from-white to-[#ECF4E8] h-[650px] flex flex-col-reverse xl:flex-row items-center justify-between">
-            <h1 class="text-[48px] xl:text-[64px] text-center xl:text-left"> PORTFÓLIO <br> ANDERSON MAIA</h1>
+        <section class="bg-linear-to-t from-white to-[#ECF4E8] h-[650px] flex flex-col-reverse gap-2 xl:flex-row items-center justify-center xl:justify-between">
+            <h1 class="text-[40px] xl:text-[64px] text-center xl:text-left"> PORTFÓLIO <br> ANDERSON MAIA</h1>
             <div class="relative">
-                <img src="assets/images/green_star.svg" aria-hidden="true" class="absolute left-[24px] top-[24px]"/>
+                <img src="assets/images/green_star.svg" aria-hidden="true" class="absolute left-[8px] md:left-[24px] top-[8px] md:top-[24px]"/>
                 <img src="assets/images/photo_star.png" alt="Foto de Anderson Maia" class="aspect-square w-[380px] xl:w-[450px]"/>
-                <img src="assets/images/green_star.svg" aria-hidden="true" class="absolute right-[24px] bottom-[24px]"/>
+                <img src="assets/images/green_star.svg" aria-hidden="true" class="absolute right-[8px] md:right-[24px] bottom-[8px] md:bottom-[24px]"/>
             </div>
         </section>
 
-        <div class="bg-dark-green h-[60px] text-white flex items-center justify-center font-unbounded font-bold gap-[20px]"> 
+        <div class="bg-dark-green text-[16px] md:text-[20px] min-h-[60px] p-4 text-white flex flex-col md:flex-row items-center justify-center font-unbounded font-bold gap-[20px]"> 
             <span> DESIGN GRÁFICO </span>
             <img aria-hidden="true" src="assets/images/white_star.svg"/>
             <span> DESIGN UI/UX </span>
@@ -51,7 +51,7 @@
                 <h3> EDUCAÇÃO </h3>
                 <div class="mt-[24px] flex flex-col lg:flex-row [12px] justify-between gap-[36px]">
                     <div class="flex flex-col w-[380px]"> 
-                        <img src="assets/images/places/IFCE.png"/> 
+                        <img src="assets/images/places/IFCE.png" class="size-[360px]"/> 
                         <div class="flex flex-col mt-[16px]">
                             <span class="text-[22px] font-semibold"> TÉCNICO INTEGRADO EM INFORMÁTICA - IFCE </span> 
                             <span class="text-[20px]"> (2022 - 2025) </span>
@@ -59,15 +59,15 @@
                     </div>
 
                     <div class="flex flex-col w-[380px]"> 
-                        <img src="assets/images/places/IUVI.png"/> 
+                        <img src="assets/images/places/IUVI.png" class="size-[360px]"/> 
                         <div class="flex flex-col mt-[16px]">
                             <span class="text-[22px] font-semibold"> GRADUAÇÃO EM SISTEMAS E MÍDIAS DIGITAIS - UFC </span> 
                             <span class="text-[20px]"> (2025 - EM ANDAMENTO) </span>
                         </div>
                     </div>
 
-                    <div class="flex flex-col w-[380px]""> 
-                        <img src="assets/images/places/CCB.png"/> 
+                    <div class="flex flex-col w-[380px]"> 
+                        <img src="assets/images/places/CCB.png" class="size-[360px]"/> 
                         <div class="flex flex-col mt-[16px]">
                             <span class="text-[22px] font-semibold"> CURSO DE LÍNGUA INGLESA A1 - CASA DE CULTURA BRITÂNICA </span> 
                             <span class="text-[20px]"> (2026 - EM ANDAMENTO) </span>
@@ -77,25 +77,25 @@
             </div>
 
             <div class="mt-[48px]">
-                <h3> BOLSAS/ESTÁGIOS </h3>
+                <h3> BOLSAS E ESTÁGIOS </h3>
                 <ul class="pl-[60px] mt-[24px] flex flex-col gap-[16px]">
                     <li class="flex flex-col gap-[-10px]">
                         <h4 class="!text-[#64B37C]"> 2024 </h4>
-                        <p class="text-dark-green font-semibold flex gap-[12px]"> 
+                        <p class="text-dark-green font-semibold flex gap-[12px] items-start"> 
                             <img src="assets/icons/lucide/microscope.svg"/>
                             Monitor da disciplina de Biologia II no Instituto Federal do Ceará 
                         </p>
                     </li>
                     <li>
                         <h4 class="!text-[#64B37C]"> 2025 </h4>
-                        <p class="text-dark-green font-semibold flex gap-[12px]"> 
+                        <p class="text-dark-green font-semibold flex gap-[12px] items-start"> 
                             <img src="assets/icons/lucide/gamepad-2.svg"/>
                             Tutor estagiário do curso Aprendendo a Programar com Games e IA na Fundação Demócrito Rocha 
                         </p>
                     </li>
                     <li>
                         <h4 class="!text-[#64B37C]"> 2026 </h4>
-                        <p class="text-dark-green font-semibold flex gap-[12px]"> 
+                        <p class="text-dark-green font-semibold flex gap-[12px] items-start"> 
                             <img src="assets/icons/lucide/code-xml.svg"/>
                             Monitor voluntário da componente curricular Programação I do curso de Sistemas e Mídias Digitais 
                         </p>
@@ -106,24 +106,138 @@
 
         <section class="bg-linear-to-t from-white to-[#ECF4E8]">
             <h2> PROJETOS </h2>
-            <ul>
-                <li> Mural SMD </li>
-                <li> Frog Jump </li>
-                <li> Galeria Fortaleza </li>
-                <li> Portal JAC </li>
-                <li> Bella e o Mistério dos Microplásticos </li>
+            <ul class="mt-[24px] flex flex-col xl:grid xl:grid-cols-3 w-full gap-10">
+                <li class="flex justify-center"> 
+                    <article class="w-[380px] flex flex-col gap-[24px]">
+                        <a 
+                            href="pages/mural.html" 
+                            class="block !rounded-tl-[20px] !rounded-br-[20px] proj-cover"
+                        > 
+                            <img src="assets/images/projects/mural/cover.png" class="scale-101">
+                        </a>
+                        <div class="flex flex-col gap-[8px]">
+                            <div class="text-[12px] text-dark-green font-medium flex"> 
+                                <span class="bg-[#CBF3BB] px-[12px] py-[8px] rounded-[20px]"> Programação Web </span> 
+                            </div>
+
+                            <div>
+                                <span class="font-semibold text-[22px]"> Mural SMD </span>
+                                <p> Sistema destinado à divulgação de informações relevantes à comunidade acadêmica do curso de Sistemas e Mídias Digitais. </p>
+                            </div>
+                        </div>
+                    </article>
+                </li>
+
+                <li class="flex justify-center"> 
+                    <article class="w-[380px] flex flex-col gap-[24px]">
+                        <a 
+                            href="pages/mural.html" 
+                            class="block rounded-tl-[20px] rounded-tr-[80px] rounded-bl-[80px] rounded-br-[20px] proj-cover"
+                        > 
+                            <img src="assets/images/projects/frog_jump/cover.png" class="scale-101">
+                        </a>
+                        <div class="flex flex-col gap-[8px]">
+                            <div class="text-[12px] text-dark-green font-medium flex gap-[10px]"> 
+                                <span class="bg-[#CBF3BB] px-[12px] py-[8px] rounded-[20px]"> Tecnologia Educacional </span> 
+                                <span class="bg-[#CBF3BB] px-[12px] py-[8px] rounded-[20px]"> Programação Web </span> 
+                            </div>
+
+                            <div>
+                                <span class="font-semibold text-[22px]"> Frog Jump </span>
+                                <p> Jogo de navegador voltado para o ensino lúdico das operações de adição e subtração para alunos do ensino fundamental I. </p>
+                            </div>
+                        </div>
+                    </article>
+                </li>
+
+                <li class="flex justify-center"> 
+                    <article class="w-[380px] flex flex-col gap-[24px]">
+                        <a 
+                            href="pages/mural.html" 
+                            class="block !rounded-tr-[20px] !rounded-bl-[20px] proj-cover"
+                        > 
+                            <img src="assets/images/projects/galeria_fortaleza/cover.png" class="scale-101">
+                        </a>
+                        <div class="flex flex-col gap-[8px]">
+                            <div class="text-[12px] text-dark-green font-medium flex gap-[10px]"> 
+                                <span class="bg-[#CBF3BB] px-[12px] py-[8px] rounded-[20px]"> Design UI/UX </span> 
+                                <span class="bg-[#CBF3BB] px-[12px] py-[8px] rounded-[20px]"> Design Gráfico </span> 
+                            </div>
+
+                            <div>
+                                <span class="font-semibold text-[22px]"> Galeria Fortaleza </span>
+                                <p> Protótipo de landing page com o propósito de incentivar o turismo criativo em Fortaleza por meio de uma gamificação com fotos. </p>
+                            </div>
+                        </div>
+                    </article>
+                </li>
+
+                <li class="flex justify-center"> 
+                    <article class="w-[380px] flex flex-col gap-[24px]">
+                        <a 
+                            href="pages/mural.html" 
+                            class="block !rounded-tr-[20px] !rounded-bl-[20px] proj-cover"
+                        > 
+                            <img src="assets/images/projects/portal_jac/cover.png" class="scale-101">
+                        </a>
+                        <div class="flex flex-col gap-[8px]">
+                            <div class="text-[12px] text-dark-green font-medium flex"> 
+                                <span class="bg-[#CBF3BB] px-[12px] py-[8px] rounded-[20px]"> Design UI/UX </span> 
+                            </div>
+
+                            <div>
+                                <span class="font-semibold text-[22px]"> Portal JAC </span>
+                                <p> Protótipo interativo de um sistema com o objetivo de gerenciar as turmas participantes e avaliações das peças teatrais da Mostra JAC do IFCE. </p>
+                            </div>
+                        </div>
+                    </article>
+                </li>
+
+                <li class="flex justify-center"> 
+                    <article class="w-[380px] flex flex-col gap-[24px]">
+                        <a 
+                            href="pages/mural.html" 
+                            class="block rounded-tl-[20px] rounded-tr-[80px] rounded-bl-[80px] rounded-br-[20px] proj-cover"
+                        > 
+                            <img src="assets/images/projects/bella/cover.png" class="scale-101 size-[380px]">
+                        </a>
+                        <div class="flex flex-col gap-[8px]">
+                            <div class="text-[12px] text-dark-green font-medium flex"> 
+                                <span class="bg-[#CBF3BB] px-[12px] py-[8px] rounded-[20px]"> Tecnologia Educacional </span> 
+                            </div>
+
+                            <div>
+                                <span class="font-semibold text-[22px]"> Bella e o Mistério dos Microplásticos </span>
+                                <p> Narrativas em formato de webcomics e vídeos para divulgação da relevante temática dos microplásticos. </p>
+                            </div>
+                        </div>
+                    </article>
+                </li>
             </ul>
         </section>
 
         <section class="bg-linear-to-t from-[#ECF4E8] to-white">
             <h2> CONTATOS </h2>
-            
+            <div class="mt-[24px] flex flex-col md:flex-row justify-center gap-4">
+                <a href="https://www.linkedin.com/in/anderson-maia0607/" class="contato flex flex-1 gap-2 justify-center bg-dark-green px-[132px] py-[12px] rounded-[50px] shadow-xl/20"> 
+                    <img src="assets/icons/linkedin.svg" aria-hidden="true" class="h-[24px]"/> 
+                    <span class="text-white font-semibold"> LinkedIn  </span>
+                </a>
+                <a href="mailto:andersonmaiast@gmail.com" class="contato flex flex-1 gap-2 justify-center bg-dark-green px-[132px] py-[12px] rounded-[50px] shadow-xl/20"> 
+                    <img src="assets/icons/lucide/mail.svg" aria-hidden="true" class="h-[24px]"/> 
+                    <span class="text-white font-semibold"> andersonmaiast@gmail.com  </span>
+                </a>
+            </div>
         </section>
     </main>
 
-    <footer class="flex flex-col items-center bg-linear-to-t from-white to-[#ECF4E8] px-[80px] mb-[28px]">
+    <footer class="flex flex-col items-center bg-linear-to-t from-white to-[#ECF4E8] px-[20px] md:px-[80px] mb-[28px]">
         <hr class="w-full border-dark-green mb-[28px]"/>
-        <span> &copy; Anderson Maia Santos </span>
+        <div class="flex justify-between items-center w-full">
+            <img src="assets/icons/anahata_icon.svg" class="size-[50px]"/>
+            <span class="w-fit h-fit text-[14px] md:text-[16px] text-dark-green"> &copy; Anderson Maia Santos </span>
+            <span class="w-fit h-fit text-[14px] md:text-[16px] text-dark-green font-semibold"> PORTFÓLIO 2027 </span>
+        </div>
     </footer>
 </body>
 
