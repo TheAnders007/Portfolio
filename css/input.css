@@ -93,9 +93,10 @@ a {
 }
 
 .contato {
-    transition: background-color 500ms;
+    transition: background-color 500ms, transform 500ms;
 }
 
 .contato:hover {
     background-color: #235207;
+    transform: translate(0, -2px)
 }
