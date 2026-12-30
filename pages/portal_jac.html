@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> Portfólio - Portal JAC </title>
+    <link rel="icon" type="image/x-icon" href="../assets/icons/anahata_icon.svg">
+    <link rel="stylesheet" href="../css/output.css" />
+</head>
+
+<body>
+    <header>
+        <img src="../assets/icons/anahata_icon.svg" alt="Símbolo do Portfólio" width="30px" />
+        <nav>
+            <ul class="flex text-[12px] gap-[36px]">
+                <li> <a href="../index.html"> HOME </a> </li>
+                <li class="relative">
+                    <button id="projects-nav" class="font-semibold"> PROJETOS </button>
+                    <ul id="projects-menu" class="hidden bg-white absolute top-[28px] right-0 py-[12px] w-[140px] rounded-[10px] shadow-xl border border-[#ECF4E8] flex flex-col"> 
+                        <li> <a href="../pages/mural_smd.html" class="hover:bg-[#ECF4E8] hover:cursor-pointer py-[8px] px-[12px] flex flex-1"> Mural SMD </a> </li>
+                        <li> <a href="../pages/frog_jump.html" class="hover:bg-[#ECF4E8] hover:cursor-pointer py-[8px] px-[12px] flex flex-1"> Frog Jump </a> </li>
+                        <li> <a href="../pages/galeria_fortaleza.html" class="hover:bg-[#ECF4E8] hover:cursor-pointer py-[8px] px-[12px] flex flex-1"> Galeria Fortaleza </a> </li>
+                        <li> <a href="../pages/portal_jac.html" class="hover:bg-[#ECF4E8] hover:cursor-pointer py-[8px] px-[12px] flex flex-1 font-semibold"> Portal JAC </a> </li>
+                        <li> <a href="../pages/bella.html" class="hover:bg-[#ECF4E8] hover:cursor-pointer py-[8px] px-[12px] flex flex-1"> Bella e o Mistério dos Microplásticos </a> </li>
+                    </ul>
+                </li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section class="bg-linear-to-t from-[#ECF4E8] to-white flex flex-col">
+            <section class="flex flex-col gap-[12px] !px-0 !py-[60px]">
+                <h1 class="text-[40px] xl:text-[64px] text-center xl:text-left leading-[1.2]"> PORTAL JAC </h1>
+                <p>
+                    Diante da dificuldade no <b> gerenciamento de turmas e avaliações na Mostra Interdisciplinar Juventude, Arte e Ciência 
+                    (JAC) do IFCE - Campus Fortaleza </b>, nossa equipe desenvolveu o protótipo interativo da aplicação Portal JAC com o 
+                    propósito de sanar esse problema.
+                </p>
+
+                <div class="grid md:grid-cols-2 gap-4">
+                    <div> 
+                        <span class="text-[18px] md:text-[22px] font-unbounded font-bold text-[#64B37C]"> CATEGORIA </span>  
+                        <p class="!text-[18px]"> Design UI/UX </p>
+                    </div>
+                    <div> 
+                        <span class="text-[18px] md:text-[22px] font-unbounded font-bold text-[#64B37C]"> EQUIPE </span>  
+                        <p class="!text-[18px]"> Alisson da Silva, Anderson Maia, Naamã Alecsander, Pedro Bruno e Yan Lucas </p>
+                    </div>
+                    <div> 
+                        <span class="text-[18px] md:text-[22px] font-unbounded font-bold text-[#64B37C]"> FUNÇÃO </span> 
+                        <p class="!text-[18px]"> Designer UI/UX </p>
+                    </div>
+                    <div> 
+                        <span class="text-[18px] md:text-[22px] font-unbounded font-bold text-[#64B37C]"> FERRAMENTAS </span> 
+                        <p class="!text-[18px]"> Figma, Gemini </p> 
+                    </div>
+                </div>
+
+                <div class="mt-[12px] relative grid md:grid-cols-3 md:grid-rows-2 justify-between md:grid-rows-[750px] gap-4">
+                    <img class="flex-1 object-cover md:col-span-2 w-full h-full min-h-0 rounded-[80px] rounded-tl-[20px] rounded-br-[20px]" src="../assets/images/projects/portal_jac/cover.png">
+                    <div class="flex flex-row md:flex-col gap-4 justify-between w-full h-full">
+                        <img class="flex-1 min-w-0 min-h-0 rounded-[20px] object-cover" src="../assets/images/projects/portal_jac/screen_01.png">
+                        <img class="flex-1 min-w-0 min-h-0 rounded-[20px] object-cover" src="../assets/images/projects/portal_jac/screen_02.png">
+                    </div>
+                </div>
+            </section>
+
+            <section class="!px-0">
+                <h2 class="mb-[12px]"> CONTEXTO </h2>
+
+                <p>
+                    Como projeto da disciplina de Interação Humano-Computador I, nosso grupo precisava resolver uma necessidade de um 
+                    cliente real através do protótipo de um recurso digital. Nesse sentido, buscamos atender a problemática apresentada 
+                    pela cliente Cristianne Sousa Bezerra, professora de biologia da rede federal do Ceará. Interessada em trabalhos 
+                    voltados para o protagonismo juvenil, a docente é organizadora da Mostra Interdisciplinar Juventude, Arte e Ciência 
+                    (JAC), projeto em que as turmas do ensino médio integrado realizam apresentações teatrais que exploram os conteúdos 
+                    que eles veem em sala de forma interdisciplinar. Ele funciona de maneira competitiva, havendo colocações para várias 
+                    categorias, semelhante a um oscar.
+                </p>
+                <br>
+                <p>
+                    Devido à grande quantidade de turmas participantes, categorias de premiação e critérios e ao tempo curto, o processo 
+                    de gerência dos processos avaliativos da mostra promovem cansaço excessivo e problemas de comunicação entre os 
+                    organizadores e as turmas participantes. Sob essa perspectiva, nós planejamos como solução o Portal JAC, um sistema 
+                    com o fito de facilitar a manipulação dos dados para os organizadores da mostra, centralizando-os no portal, além de 
+                    conferir maior transparência dos resultados para os estudantes participantes.
+                </p>
+            </section>
+
+            <section class="!px-0">
+                <h2 class="mb-[12px]"> COLETA DE DADOS </h2>
+
+                <p>
+                    Para obter uma análise aprofundada da situação e compreender as reais necessidades das partes interessadas, realizamos 
+                    alguns métodos de pesquisas: um questionário online para estudantes do IFCE que já participaram de edições anteriores 
+                    da JAC; um grupo de foco com duas docentes organizadoras do projeto para ouvir suas percepções; e análise documental 
+                    de editais e planilhas de notas dos anos anteriores para que conhecêssemos os padrões nas regras da competição.
+                </p>
+                <br>
+                <p>
+                    A partir do questionário, separamos o grupo dos estudantes em dois perfis: o perfil A, que indica aqueles que 
+                    demonstraram satisfação em relação à transparência do sistema de pontuação da JAC, e o perfil B, sendo os que 
+                    apresentaram contestações à mesma pergunta. Levando em consideração que mais de 80% dos alunos do perfil B haviam 
+                    participado da mostra apenas uma vez, infere-se que a primeira participação é acompanhada da dificuldade no 
+                    entendimento pleno do funcionamento da JAC. Para representar melhor os dois perfis, elaboramos as personas do Miguel 
+                    Carlos (perfil A) e da Helena Kethelyn (perfil B).
+                </p>
+
+                <div class="flex flex-col gap-4 my-[12px]">
+                    <img src="../assets/images/projects/portal_jac/persona_miguel.png" alt="Persona Miguel">
+                    <img src="../assets/images/projects/portal_jac/persona_helena.png" alt="Persona Helena">
+                </div>
+
+                <p>
+                    Além disso, o grupo de foco com as professoras confirmou que a maior dificuldade delas vinculava-se à grande quantidade
+                    de categorias distintas com diferentes critérios somada à demanda de calcular as notas em um curto período de tempo. 
+                    Desse modo, a aplicação deveria focar em acelerar o processo de cálculo das notas, bem como especificar os critérios de 
+                    ranking das categorias. Nesse sentido, a persona da Regina Maria ilustra bem a realidade delas.
+                </p>
+
+                <img class="my-[12px]" src="../assets/images/projects/portal_jac/persona_regina.png" alt="Persona Regina">
+            </section>
+
+            <section class="!px-0">
+                <h2> PROTÓTIPO </h2>
+
+                <div class="grid grid-cols-2 md:grid-cols-4">
+                    <div class="w-full flex justify-center "> <img src="../assets/images/projects/portal_jac/screens_grid/screen_01.png"> </div>
+                    <div class="w-full flex justify-center "> <img src="../assets/images/projects/portal_jac/screens_grid/screen_02.png"> </div>
+                    <div class="w-full flex justify-center "> <img src="../assets/images/projects/portal_jac/screens_grid/screen_03.png"> </div>
+                    <div class="w-full flex justify-center "> <img src="../assets/images/projects/portal_jac/screens_grid/screen_04.png"> </div>
+                    <div class="w-full flex justify-center "> <img src="../assets/images/projects/portal_jac/screens_grid/screen_05.png"> </div>
+                    <div class="w-full flex justify-center "> <img src="../assets/images/projects/portal_jac/screens_grid/screen_06.png"> </div>
+                    <div class="w-full flex justify-center "> <img src="../assets/images/projects/portal_jac/screens_grid/screen_07.png"> </div>
+                    <div class="w-full flex justify-center "> <img src="../assets/images/projects/portal_jac/screens_grid/screen_08.png"> </div>
+                    <div class="w-full flex justify-center "> <img src="../assets/images/projects/portal_jac/screens_grid/screen_09.png"> </div>
+                    <div class="w-full flex justify-center "> <img src="../assets/images/projects/portal_jac/screens_grid/screen_10.png"> </div>
+                    <div class="w-full flex justify-center "> <img src="../assets/images/projects/portal_jac/screens_grid/screen_11.png"> </div>
+                    <div class="w-full flex justify-center "> <img src="../assets/images/projects/portal_jac/screens_grid/screen_12.png"> </div>
+                </div>
+            </section>
+        </section>
+
+        <section class="bg-linear-to-t from-white to-[#ECF4E8]">
+            <h2 class="!text-[40px]"> CONFIRA OUTROS PROJETOS </h2>
+
+            <ul class="mt-[24px] flex flex-col xl:grid xl:grid-cols-4 w-full gap-10">
+                <li class="flex justify-center"> 
+                    <article class="w-[284px] flex flex-col gap-[24px]">
+                        <a 
+                            href="../pages/mural_smd.html" 
+                            class="block !rounded-tl-[20px] !rounded-br-[20px] proj-cover"
+                        > 
+                            <img src="../assets/images/projects/mural/cover.png" class="scale-101 size-[284px]">
+                        </a>
+                        <div class="flex flex-col gap-[8px]">
+                            <div class="text-[11px] text-dark-green font-medium flex"> 
+                                <span class="bg-[#CBF3BB] px-[12px] py-[8px] rounded-[20px]"> Programação Web </span> 
+                            </div>
+
+                            <div>
+                                <span class="font-semibold text-[20px]"> Mural SMD </span>
+                                <p class="!text-[18px]"> Sistema destinado à divulgação de informações relevantes à comunidade acadêmica do curso de Sistemas e Mídias Digitais. </p>
+                            </div>
+                        </div>
+                    </article>
+                </li>
+
+                <li class="flex justify-center"> 
+                    <article class="w-[284px] flex flex-col gap-[24px]">
+                        <a 
+                            href="../pages/frog_jump.html" 
+                            class="block proj-cover"
+                        > 
+                            <img src="../assets/images/projects/frog_jump/cover.png" class="scale-101 size-[284px]">
+                        </a>
+                        <div class="flex flex-col gap-[8px]">
+                            <div class="text-[11px] text-dark-green font-medium flex gap-[10px]"> 
+                                <span class="bg-[#CBF3BB] px-[12px] py-[8px] rounded-[20px]"> Tecnologia Educacional </span> 
+                                <span class="bg-[#CBF3BB] px-[12px] py-[8px] rounded-[20px]"> Programação Web </span> 
+                            </div>
+
+                            <div>
+                                <span class="font-semibold text-[20px]"> Frog Jump </span>
+                                <p class="!text-[18px]"> Jogo de navegador voltado para o ensino lúdico das operações de adição e subtração para alunos do ensino fundamental I.  </p>
+                            </div>
+                        </div>
+                    </article>
+                </li>
+
+                <li class="flex justify-center"> 
+                    <article class="w-[284px] flex flex-col gap-[24px]">
+                        <a 
+                            href="../pages/galeria_fortaleza.html" 
+                            class="block proj-cover"
+                        > 
+                            <img src="../assets/images/projects/galeria_fortaleza/cover.png" class="scale-101 size-[284px]">
+                        </a>
+                        <div class="flex flex-col gap-[8px]">
+                            <div class="text-[11px] text-dark-green font-medium flex gap-[10px]"> 
+                                <span class="bg-[#CBF3BB] px-[12px] py-[8px] rounded-[20px]"> Design UI/UX </span> 
+                                <span class="bg-[#CBF3BB] px-[12px] py-[8px] rounded-[20px]"> Design Gráfico </span> 
+                            </div>
+
+                            <div>
+                                <span class="font-semibold text-[20px]"> Galeria Fortaleza </span>
+                                <p class="!text-[18px]"> Protótipo de landing page com o propósito de incentivar o turismo criativo em Fortaleza por meio de uma gamificação com fotos. </p>
+                            </div>
+                        </div>
+                    </article>
+                </li>
+
+                <li class="flex justify-center"> 
+                    <article class="w-[284px] flex flex-col gap-[24px]">
+                        <a 
+                            href="../pages/bella.html" 
+                            class="block !rounded-tr-[20px] !rounded-bl-[20px] proj-cover"
+                        > 
+                            <img src="../assets/images/projects/bella/cover.png" class="scale-101 size-[284px]">
+                        </a>
+                        <div class="flex flex-col gap-[8px]">
+                            <div class="text-[11px] text-dark-green font-medium flex"> 
+                                <span class="bg-[#CBF3BB] px-[12px] py-[8px] rounded-[20px]"> Tecnologia Educacional </span> 
+                            </div>
+
+                            <div>
+                                <span class="font-semibold text-[20px]"> Bella e o Mistério dos Microplásticos </span>
+                                <p class="!text-[18px]"> Narrativas em formato de webcomics e vídeos para divulgação da relevante temática dos microplásticos. </p>
+                            </div>
+                        </div>
+                    </article>
+                </li>
+            </ul>
+        </section>
+    </main>
+
+     <footer class="flex flex-col items-center bg-linear-to-t from-[#ECF4E8] to-white px-[20px] md:px-[80px] pb-[28px]">
+        <hr class="w-full border-dark-green mb-[28px]"/>
+        <div class="flex justify-between items-center w-full">
+            <img src="../assets/icons/anahata_icon.svg" class="size-[50px]"/>
+            <span class="w-fit h-fit text-[14px] md:text-[16px] text-dark-green"> &copy; Anderson Maia Santos </span>
+            <span class="w-fit h-fit text-[14px] md:text-[16px] text-dark-green font-semibold"> PORTFÓLIO 2027 </span>
+        </div>
+    </footer>
+</body>
+
+<script src="../scripts/projects_menu.js"> </script>
+
+</html>
